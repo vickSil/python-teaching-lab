@@ -1,0 +1,9 @@
+{
+  "lessons": 4,
+  "planned_hours": 8,
+  "sample_media": 8.0,
+  "topics": {
+    "Python": 2,
+    "SQL": 1
+  }
+}
